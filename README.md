@@ -6,8 +6,6 @@ Choose man or woman, child, adult or elder, and night or day. The steps change t
 
 ## Play
 
-Open `index.html` through any web server, or turn on GitHub Pages (Settings, Pages, Deploy from a branch, `main`, `/root`).
-
 - Stick or arrow keys to walk, drag to look
 - **Guide me** walks for you
 - **View** switches between following, a calm view from above, and your own eyes

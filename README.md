@@ -14,7 +14,7 @@ My heart was full, but so was my head. What do I do first? Which dua do I say, a
 
 So I searched. Website after website, lecture after lecture. There was so much out there, but finding what I could trust took a long time. Slowly, I gathered the duas into a small PDF of my own.
 
-That PDF travelled with me to Makkah. I walked around the Ka'bah alone, with it in my hand.
+That PDF travelled with me to Makkah. I was alone, but it stayed in my hand through every step, from tawaf to sa'i.
 
 I came home, but one thought stayed with me: somewhere, someone is packing for Umrah right now with the same questions I had. What if they could walk through it once before they go?
 

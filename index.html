@@ -516,8 +516,13 @@ const phiOf=(x,z)=>Math.atan2(-(z+4),x);
 
 /* ---------- The journey ---------- */
 const LANE=14.6;
+// shown once per session, when the walk first starts
+let tipped=false;try{tipped=sessionStorage.getItem('labbayk-tips')==='1'}catch(e){}
+async function tips(){if(tipped)return;
+  await sheet(`<h2>Two buttons to help you</h2><h3>Guide me</h3><p>Tap it and the game walks for you. You only tap the steps, such as raising your hand. Tap it again to walk by yourself.</p><h3>Skip</h3><p>After two rounds of tawaf, a button appears to skip to round seven. Sa'i has the same. In a real Umrah, all seven are needed.</p><button class="big" data-r="1">Continue</button>`);
+  tipped=true;try{sessionStorage.setItem('labbayk-tips','1')}catch(e){}}
 async function sIhram(){
-  go('M',ENT.x,ENT.z,Math.atan2(-ENT.x,-4-ENT.z));free=false;camMode='sky';place('Miqat');
+  go('M',ENT.x,ENT.z,Math.atan2(-ENT.x,-4-ENT.z));free=false;camMode='sky';place('Miqat');await tips();
   const m=man(),kid=set.age==='child',old=set.age==='elder';
   await sheet(`<h2>Ihram, before you pass the miqat</h2><ul>${m?`<li>Bathe, use scent on the body only, then wear two plain unstitched sheets and sandals.</li><li>Keep your head uncovered. Both shoulders stay covered until tawaf.</li><li>Say the talbiyah aloud.</li>`:`<li>Bathe, then wear your ordinary modest clothes in any colour.</li><li>No niqab or gloves are worn in ihram.</li><li>Say the talbiyah quietly.</li><li>During menses you can enter ihram, and wait until you are pure before tawaf.</li>`}<li>In ihram: no perfume, no cutting hair or nails, no hunting, no marital relations.</li>${kid?'<li>A parent or guardian helps a young child with the intention and each step.</li>':''}${old?'<li>Rest whenever you need to. Wheelchairs and carts are available for tawaf and sa\'i.</li>':''}</ul><div class="d">${duaHTML('niyyah')}</div><button class="big" data-r="1">Make the intention</button>`);
 }
